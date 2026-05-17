@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "user1",
+      "username": "alex",
+      "password": "123",
+      "avatar": "https://ui-avatars.com/api/?background=6366f1&color=fff&name=Alex",
+      "registeredAt": "2024-01-01T10:00:00Z"
+    },
+    {
+      "id": "user2",
+      "username": "maria",
+      "password": "123",
+      "avatar": "https://ui-avatars.com/api/?background=ef4444&color=fff&name=Maria",
+      "registeredAt": "2024-01-02T10:00:00Z"
+    }
+  ]
+}
